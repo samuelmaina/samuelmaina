@@ -2,8 +2,8 @@
 
 
 <h3> &nbsp;👩🏾‍💻 About Me </h3>
-Samuel Maina is a results-driven Software Engineer with 3.5+ years of experience building scalable, high-performance applications in finance, IoT, Machine Learning, and blockchain. Expertise in Spring Boot, Node.js, React.js and cloud technologies (AWS, Azure, Docker) with a strong background in microservices, distributed systems, and real-time data processing.
-Passionate about clean architecture and following good software principles such as automated testing and solving complex problems using simple solutions. Committed to delivering secure, user-centric solutions that drive business growth.
+Samuel Maina Wanjiru is a results-driven Mid-Level Software Engineer with 4 years of experience building scalable, high-performance applications across healthcare, fintech, IoT, and open-source machine learning. Expertise in Spring Boot, Node.js, React.js, Apache Kafka, and AI/RAG pipelines (OpenAI, AWS OpenSearch) across AWS and Azure cloud environments.
+Passionate about clean architecture, Test-Driven Development (TDD), and committed to delivering reliable, user-centric software.
 
 ## 🌐Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-maina-ke/) 
