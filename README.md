@@ -2,7 +2,7 @@
 
 
 <h3> &nbsp;👩🏾‍💻 About Me </h3>
-Samuel Maina Wanjiru is a results-driven Mid-Level Software Engineer with 4 years of experience building scalable, high-performance applications across healthcare, fintech, IoT, and open-source machine learning. Expertise in Spring Boot, Node.js, React.js, Apache Kafka, and AI/RAG pipelines (OpenAI, AWS OpenSearch) across AWS and Azure cloud environments.
+Samuel Maina is a results-driven Mid-Level Software Engineer with 4 years of experience building scalable, high-performance applications across healthcare, fintech, IoT, and open-source machine learning. Expertise in Spring Boot, Node.js, React.js, Apache Kafka, and AI/RAG pipelines (OpenAI, AWS OpenSearch) across AWS and Azure cloud environments.
 Passionate about clean architecture, Test-Driven Development (TDD), and committed to delivering reliable, user-centric software.
 
 ## 🌐Socials
